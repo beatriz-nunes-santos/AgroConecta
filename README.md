@@ -25,3 +25,14 @@ Beatriz Nunes dos Santos é a idealizadora e responsável pela concepção, mode
 - [Roadmap](ROADMAP.md)
 
 [Portfólio acadêmico](https://github.com/beatriz-nunes-santos/portfolio-acad-sist-informacao)
+
+
+## Histórico de desenvolvimento
+
+[Figma Make — primeira versão](https://www.figma.com/make/Uaz4IRjzNbZI4GIZkiydps/Make-it-work?t=utCL7urkXAIBx8uj-20&fullscreen=1)
+
+[Figma Design — versão entregue](https://www.figma.com/proto/EKdirzaID11X6L65PKRHMT/New-design-file--Community-?node-id=382-15&t=HyuoiROZXHk1ozIO-1)
+
+- [Histórico de prototipação](docs/PROTOTIPACAO.md)
+- [Diário de bordo](docs/DIARIO-DE-BORDO.md)
+- [Identidade visual](docs/IDENTIDADE-VISUAL.md)
